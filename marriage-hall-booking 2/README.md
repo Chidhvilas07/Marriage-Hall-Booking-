@@ -209,9 +209,20 @@ Content-Type: application/json
 
 ## 9. Screenshots
 
-![Dashboard](docs/screenshots/01-dashboard.png)
-![Add Booking](docs/screenshots/02-add-booking.png)
-![MySQL Table](docs/screenshots/07-mysql-table.png)
+![Dashboard](
+<img width="1512" height="982" alt="Screenshot 2026-12-01 at 10 29 26 AM" src="https://github.com/user-attachments/assets/b1ce68df-b6e1-45d2-99e3-95c0ca7361b3" />
+
+)
+![Add Booking](
+<img width="1512" height="982" alt="Screenshot 2026-12-01 at 10 29 13 AM" src="https://github.com/user-attachments/assets/f97e3ffd-e1de-4733-a9a5-dc42c177ecda" />
+
+)
+![abmin](
+<img width="1512" height="982" alt="Screenshot 2026-12-01 at 10 29 02 AM" src="https://github.com/user-attachments/assets/ed5694ad-17d0-4d59-b0b7-f2fc0f9d7d4b" />
+
+)
+
+
 
 ---
 
