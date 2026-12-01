@@ -1,0 +1,33 @@
+.topbar { background: var(--ink); }
+.brand { color: #fff; text-decoration: none; font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.35rem; }
+.brand i { color: var(--gold); }
+.hero { background: var(--ink); color: #fff; padding: 2.25rem 0 3.5rem; border-bottom: 5px solid var(--gold); }
+.hero-title { font-size: clamp(1.9rem, 4.5vw, 3rem); font-weight: 700; letter-spacing: -.01em; max-width: 18ch; }
+.hero-sub { color: #b4d0d4; font-size: 1.1rem; margin-bottom: 1.5rem; }
+
+.searchbar { background: #fff; color: var(--text); border-radius: 10px; padding: 1rem; display: grid; gap: .75rem;
+  grid-template-columns: repeat(6, minmax(0, 1fr)); box-shadow: 0 10px 30px rgba(0,0,0,.18); margin-bottom: -2.75rem; }
+.searchbar .field label { display: block; font-size: .8rem; font-weight: 600; color: var(--muted); margin-bottom: .2rem; }
+.searchbar .field-btn { align-self: end; }
+main.container-xl { padding-top: 4.5rem !important; }
+
+.hall-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; height: 100%;
+  display: flex; flex-direction: column; transition: transform .15s ease, box-shadow .15s ease; cursor: pointer; }
+.hall-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(18,52,59,.14); }
+.hall-img { height: 190px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.55); font-size: 3.2rem; }
+.hall-body { padding: 1rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+.hall-name { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1.2rem; margin: 0; }
+.hall-meta { color: var(--muted); font-size: .92rem; }
+.chip { display: inline-block; background: #eaf1f0; color: var(--ink); border-radius: 999px; padding: .2rem .6rem; font-size: .78rem; font-weight: 500; margin: 0 .25rem .25rem 0; }
+.hall-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; }
+.price { font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.price small { color: var(--muted); font-weight: 400; }
+
+.detail-img { height: 260px; border-radius: 8px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.55); font-size: 4rem; }
+.book-box { border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem; background: #f8faf9; position: sticky; top: 0; }
+.busy-list { font-size: .88rem; color: var(--bad); }
+.confirm { text-align: center; padding: 2rem 1rem; }
+.confirm i { font-size: 3.5rem; color: var(--ok); }
+
+@media (max-width: 991.98px) { .searchbar { grid-template-columns: repeat(2, minmax(0, 1fr)); } .field-btn { grid-column: 1 / -1; } }
+@media (max-width: 575.98px) { .hero { padding-bottom: 8rem; } main.container-xl { padding-top: 5rem !important; } }
