@@ -33,7 +33,7 @@ Check venue, target date, and session slot (`FULL_DAY`, `MORNING`, `EVENING`) in
 ### 2. Curated Pavilions Catalog
 Four seeded banquet halls (`Royal Darbar Grand Ballroom`, `Emerald Courtyard Lawn`, `Pearl Glass Conservatory`, `Saffron Sky Terrace`) stored in the database with capacities, base tariffs, bridal suites, and parking bays.
 
-![Curated Pavilions Catalog] <img width="1440" height="900" alt="02-curated-pavilions" src="https://github.com/user-attachments/assets/481df55d-f3bb-46f5-8a58-a8c3ff7a7a0a" />
+ <img width="1440" height="900" alt="02-curated-pavilions" src="https://github.com/user-attachments/assets/481df55d-f3bb-46f5-8a58-a8c3ff7a7a0a" />
 
 
 ### 3. Interactive Monthly Availability Matrix
