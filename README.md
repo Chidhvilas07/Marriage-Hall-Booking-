@@ -39,8 +39,8 @@ Four seeded banquet halls (`Royal Darbar Grand Ballroom`, `Emerald Courtyard Law
 ### 3. Interactive Monthly Availability Matrix
 Live calendar showing locked `CONFIRMED` and `PENDING` slots across halls, with one-click booking on open future dates.
 
-![Monthly Availability Matrix]( <img width="1440" height="900" alt="03-monthly-availability-calendar" src="https://github.com/user-attachments/assets/24b2d3d5-a96d-430a-ac70-a40aa0d79a10" />
-)
+![Monthly Availability Matrix] <img width="1440" height="900" alt="03-monthly-availability-calendar" src="https://github.com/user-attachments/assets/24b2d3d5-a96d-430a-ac70-a40aa0d79a10" />
+
 
 ### 4. Reservations & Report Console (KPIs, SQL Reports, & Audit Ledger)
 Live financial KPIs, `URLSearchParams`-powered report triggers (`/reports/dates`, `/reports/capacity`, `/reports/status`), status filter tabs, search, CSV export, and CRUD actions.
