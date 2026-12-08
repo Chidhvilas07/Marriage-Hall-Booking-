@@ -27,14 +27,14 @@ Full-stack **Marriage Hall Booking Management System** built strictly to the min
 ### 1. Landing Hero & Instant Slot Availability Checker
 Check venue, target date, and session slot (`FULL_DAY`, `MORNING`, `EVENING`) in real time before opening a reservation.
 
-![Hero and Instant Slot Availability Checker]( <img width="1440" height="900" alt="01-hero-and-availability-check" src="https://github.com/user-attachments/assets/1980f005-c3d7-4aea-93fd-318f65fc42f2" />
-)
+![Hero and Instant Slot Availability Checker] <img width="1440" height="900" alt="01-hero-and-availability-check" src="https://github.com/user-attachments/assets/1980f005-c3d7-4aea-93fd-318f65fc42f2" />
+
 
 ### 2. Curated Pavilions Catalog
 Four seeded banquet halls (`Royal Darbar Grand Ballroom`, `Emerald Courtyard Lawn`, `Pearl Glass Conservatory`, `Saffron Sky Terrace`) stored in the database with capacities, base tariffs, bridal suites, and parking bays.
 
-![Curated Pavilions Catalog]( <img width="1440" height="900" alt="02-curated-pavilions" src="https://github.com/user-attachments/assets/481df55d-f3bb-46f5-8a58-a8c3ff7a7a0a" />
-)
+![Curated Pavilions Catalog] <img width="1440" height="900" alt="02-curated-pavilions" src="https://github.com/user-attachments/assets/481df55d-f3bb-46f5-8a58-a8c3ff7a7a0a" />
+
 
 ### 3. Interactive Monthly Availability Matrix
 Live calendar showing locked `CONFIRMED` and `PENDING` slots across halls, with one-click booking on open future dates.
@@ -45,20 +45,20 @@ Live calendar showing locked `CONFIRMED` and `PENDING` slots across halls, with 
 ### 4. Reservations & Report Console (KPIs, SQL Reports, & Audit Ledger)
 Live financial KPIs, `URLSearchParams`-powered report triggers (`/reports/dates`, `/reports/capacity`, `/reports/status`), status filter tabs, search, CSV export, and CRUD actions.
 
-![Reservations Ledger and Report Console]( <img width="1440" height="900" alt="04-reservations-ledger-reports" src="https://github.com/user-attachments/assets/0bb94d00-9dd1-49f6-88be-fb9162e946b9" />
-)
+![Reservations Ledger and Report Console] <img width="1440" height="900" alt="04-reservations-ledger-reports" src="https://github.com/user-attachments/assets/0bb94d00-9dd1-49f6-88be-fb9162e946b9" />
+
 
 ### 5. Reservation Form with Input Validations & Live GST Tariff Engine
 Enforces strict client & server validations (customer name cannot start with spaces/`&` or contain dots/numbers/special characters other than `&`; 10-digit mobile number only; strictly future event date; capacity `> 50`; slot conflict guard) with live 18% GST calculation.
 
-![New Pavilion Reservation Modal and Live Tariff Estimator]( <img width="1440" height="900" alt="05-booking-modal-validation" src="https://github.com/user-attachments/assets/b8e4f079-fc0d-4b31-9282-4baf43f6d7c6" />
-)
+![New Pavilion Reservation Modal and Live Tariff Estimator] <img width="1440" height="900" alt="05-booking-modal-validation" src="https://github.com/user-attachments/assets/b8e4f079-fc0d-4b31-9282-4baf43f6d7c6" />
+
 
 ### 6. Printable Tax Invoice & Booking Receipt
 Itemized GST receipt displaying venue rental, per-guest catering, decor package, advance received, and remaining balance due.
 
-![Printable Tax Invoice and Booking Receipt]( <img width="1440" height="900" alt="06-tax-invoice-receipt" src="https://github.com/user-attachments/assets/9fa58a1e-a1db-4da1-b2ba-bc1b1f8d2958" />
-)
+![Printable Tax Invoice and Booking Receipt] <img width="1440" height="900" alt="06-tax-invoice-receipt" src="https://github.com/user-attachments/assets/9fa58a1e-a1db-4da1-b2ba-bc1b1f8d2958" />
+
 
 ---
 
